@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hollowvisuals",
+  "version": "${version}",
+  "name": "HollowVisuals",
+  "description": "A customizable visual client mod for HollowSMP.",
+  "authors": ["HollowSMP"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hollowsmp.hollowvisuals.HollowVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
